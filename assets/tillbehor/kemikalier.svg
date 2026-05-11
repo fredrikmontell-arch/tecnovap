@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 450 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="450" height="450" fill="#E8F5EA"/>
+  <!-- floor line -->
+  <rect x="0" y="360" width="450" height="90" fill="rgba(0,0,0,0.06)"/>
+  <ellipse cx="225" cy="362" rx="170" ry="6" fill="rgba(0,0,0,0.06)"/>
+  <g>
+    <!-- head -->
+    <circle cx="175" cy="130" r="22" fill="#F2C9A6"/>
+    <!-- hair cap -->
+    <path d="M 153 127 A 22 22 0 0 1 197 127 L 197 118 A 22 22 0 0 0 153 118 Z" fill="#1F2933"/>
+    <!-- neck -->
+    <rect x="169" y="148" width="12" height="10" fill="#F2C9A6"/>
+    <!-- torso (shirt) -->
+    <path d="M 149 158 Q 145 220 147 280 L 203 280 Q 205 220 201 158 Z" fill="#2E7D6B"/>
+    <!-- pants -->
+    <rect x="149" y="280" width="22" height="65" rx="3" fill="#1F2933"/>
+    <rect x="179" y="280" width="22" height="65" rx="3" fill="#1F2933"/>
+    <!-- shoes -->
+    <ellipse cx="161" cy="350" rx="14" ry="5" fill="#0F1419"/>
+    <ellipse cx="189" cy="350" rx="14" ry="5" fill="#0F1419"/>
+  </g>
+  <!-- shelf/table -->
+  <rect x="240" y="280" width="200" height="10" fill="#7A8590"/>
+  <!-- bottles -->
+  <rect x="260" y="230" width="36" height="50" rx="4" fill="#FFF000"/>
+  <rect x="266" y="220" width="24" height="14" rx="3" fill="#5A6470"/>
+  <rect x="310" y="220" width="40" height="60" rx="4" fill="#3A4756"/>
+  <rect x="318" y="208" width="24" height="16" rx="3" fill="#1A2330"/>
+  <rect x="365" y="240" width="36" height="40" rx="4" fill="#A4C6E8"/>
+  <rect x="371" y="230" width="24" height="14" rx="3" fill="#5A6470"/>
+  <!-- person holding a bottle -->
+  
+  <line x1="199" y1="158" x2="270" y2="240" stroke="#3367C6" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="270" cy="240" r="7" fill="#F2C9A6"/>
+  <rect x="250" y="220" width="20" height="34" rx="3" fill="#9AA5B0"/>
+        
+  <ellipse cx="175" cy="355" rx="40" ry="5" fill="rgba(0,0,0,0.12)"/>
+</svg>

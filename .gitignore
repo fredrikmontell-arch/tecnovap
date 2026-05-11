@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+.cache/
+
+# Node (not used today, but good defaults if you ever add a build step)
+node_modules/
+
+# Vercel
+.vercel/

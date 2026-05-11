@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 450 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="450" height="450" fill="#EAF7EE"/>
+  <!-- floor line -->
+  <rect x="0" y="360" width="450" height="90" fill="rgba(0,0,0,0.06)"/>
+  <ellipse cx="225" cy="362" rx="170" ry="6" fill="rgba(0,0,0,0.06)"/>
+  <g>
+    <!-- head -->
+    <circle cx="175" cy="220" r="22" fill="#F2C9A6"/>
+    <!-- hair cap -->
+    <path d="M 153 217 A 22 22 0 0 1 197 217 L 197 208 A 22 22 0 0 0 153 208 Z" fill="#1F2933"/>
+    <!-- neck -->
+    <rect x="169" y="238" width="12" height="10" fill="#F2C9A6"/>
+    <!-- torso (shirt) -->
+    <path d="M 149 248 Q 145 310 147 370 L 203 370 Q 205 310 201 248 Z" fill="#2E7D6B"/>
+    <!-- pants -->
+    <rect x="149" y="370" width="22" height="65" rx="3" fill="#1F2933"/>
+    <rect x="179" y="370" width="22" height="65" rx="3" fill="#1F2933"/>
+    <!-- shoes -->
+    <ellipse cx="161" cy="440" rx="14" ry="5" fill="#0F1419"/>
+    <ellipse cx="189" cy="440" rx="14" ry="5" fill="#0F1419"/>
+  </g>
+  <!-- long pole going up -->
+  <rect x="280" y="40" width="10" height="280" fill="#3A4756"/>
+  <!-- brush head at top -->
+  <rect x="260" y="30" width="50" height="20" rx="3" fill="#FFF000"/>
+  <rect x="248" y="20" width="74" height="10" rx="2" fill="#2A3340"/>
+  <!-- person reaching up holding pole -->
+  
+  <line x1="196" y1="248" x2="285" y2="320" stroke="#3367C6" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="285" cy="320" r="7" fill="#F2C9A6"/>
+  
+  <line x1="196" y1="248" x2="285" y2="200" stroke="#3367C6" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="285" cy="200" r="7" fill="#F2C9A6"/>
+        
+  <ellipse cx="175" cy="445" rx="40" ry="5" fill="rgba(0,0,0,0.12)"/>
+</svg>

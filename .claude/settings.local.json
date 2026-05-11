@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_figma_figma__get_metadata",
+      "mcp__plugin_figma_figma__get_design_context",
+      "mcp__plugin_figma_figma__get_screenshot",
+      "Bash(mkdir -p /Users/fredrikmontell/Tecnovap/assets)",
+      "Bash(curl -s -o /Users/fredrikmontell/Tecnovap/assets/logo.png \"https://www.figma.com/api/mcp/asset/1696f864-c195-42cf-ad3e-2f20c6707eda\")",
+      "Bash(curl -s -o /Users/fredrikmontell/Tecnovap/assets/search.svg \"https://www.figma.com/api/mcp/asset/eb4d64b0-d50d-44c7-b99f-c6f66f6b7eae\")",
+      "Bash(curl -s -o /Users/fredrikmontell/Tecnovap/assets/header-preview.png \"https://www.figma.com/api/mcp/asset/7af7b377-a3c3-4cad-8a0b-fa8915dcacf5\")",
+      "Bash(python3 -m http.server 8765)",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8765/index.html)",
+      "Bash(curl -s -o /Users/fredrikmontell/Tecnovap/assets/home-full.png \"https://www.figma.com/api/mcp/asset/64664393-5e9f-47bb-a3b1-1fa6928c3851\")",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(mv index.html legacy.html)",
+      "Bash(mv index-edit.html index.html)",
+      "Bash(sed -i '' 's|index-edit\\\\.html|index.html|g' *.html)",
+      "Bash(grep -l \"index-edit\" *.html)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c commit.gpgsign=false commit -m ' *)"
+    ]
+  }
+}

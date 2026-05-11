@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produkter – Tecnovap Scandinavia AB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles-edit.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="phone">Tveka inte att ringa oss vid frågor: <a href="tel:+4685908609">08 590 860 90</a></span>
+        <a href="#service" class="service-link">Till Service &amp; Vanliga frågor</a>
+      </div>
+    </div>
+
+    <div class="main-row-wrap">
+      <div class="main-row">
+        <a href="index.html" class="logo" aria-label="Tecnovap Scandinavia AB – startsida">
+          <img src="assets/logo.png" alt="Tecnovap Scandinavia AB" />
+        </a>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Öppna meny">
+            <span></span><span></span><span></span>
+          </button>
+
+          <ul id="primary-menu" class="nav-list">
+            <li><a href="index.html#anvandningsomraden">Användningsområden</a></li>
+            <li><a href="produkter.html" aria-current="page">Produkter</a></li>
+            <li><a href="tillbehor.html">Tillbehör</a></li>
+            <li><a href="index.html#kundcase">Kundcase</a></li>
+            <li><a href="index.html#nyhetsbloggen">Nyhetsbloggen</a></li>
+            <li><a href="index.html#hyra">Hyra städmaskiner</a></li>
+            <li><a href="index.html#kontakt">Kontakta oss</a></li>
+          </ul>
+
+          <button class="search-btn" type="button" aria-expanded="false" aria-controls="search-panel" aria-label="Sök">
+            <img src="assets/search.svg" alt="" aria-hidden="true" />
+          </button>
+        </nav>
+      </div>
+
+      <div class="search-panel" id="search-panel" aria-hidden="true">
+        <form class="search-form" role="search" action="#" method="get">
+          <span class="search-form-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            name="q"
+            class="search-input"
+            placeholder="Sök produkter, kundcase, ångtvättar..."
+            autocomplete="off"
+            aria-label="Sök på Tecnovap"
+          />
+          <button type="submit" class="search-submit btn-red"><span>Sök</span></button>
+          <button type="button" class="search-close" aria-label="Stäng sök">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <nav class="breadcrumbs" aria-label="Brödsmulor">
+          <a href="index.html">Hem</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Produkter</span>
+        </nav>
+        <p class="page-hero-eyebrow">Produkter</p>
+        <h1 class="page-hero-heading">Professionella maskiner för rengöring i världsklass</h1>
+        <p class="page-hero-body">Marknadens största utbud av professionella ångtvättar, höghöjdsstädning, golvtvättar och tillbehör. Hitta rätt maskin för just ditt behov.</p>
+      </div>
+    </section>
+
+    <section class="produkter">
+      <div class="produkter-inner">
+        <ul class="produkter-grid">
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/tecnovap-angtvattar/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/steam-power.png" alt="Tecnovap Ångtvätt" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Tecnovap Ångtvättar</h2>
+                <span class="produkter-count">16 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/spacevac/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/spacevac.webp" alt="SpaceVac höghöjdsstädning" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">SpaceVac Höghöjdsstädning</h2>
+                <span class="produkter-count">3 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/vaccums-spacevac/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/spacevac-vac.png" alt="SpaceVac industridammsugare" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">SpaceVac industridammsugare</h2>
+                <span class="produkter-count">3 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/duplex-golvtvattar/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/duplex.jpg" alt="Duplex golvtvätt" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Duplex golvtvättar</h2>
+                <span class="produkter-count">7 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/kombiskurmaskin/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/kombi-ultra45.png" alt="Kombiskurmaskin Ultra 45" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Kombiskurmaskin</h2>
+                <span class="produkter-count">1 produkt</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/duplex-rulltrappstvattar/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/duplex-escalator.jpg" alt="Duplex rulltrappstvätt" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Duplex rulltrappstvättar</h2>
+                <span class="produkter-count">3 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/eluppvarmda-hogtryckstvattar/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/ecopower.png" alt="Eluppvärmd högtryckstvätt" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Eluppvärmda högtryckstvättar</h2>
+                <span class="produkter-count">8 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/z-water-system/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/zwater.webp" alt="Z-Water System" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Z-Water System Alkaliskt vatten</h2>
+                <span class="produkter-count">4 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/hygienkontroll/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/lumitester.jpg" alt="Lumitester Smart och Lucipac A3" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Hygienkontroll Kikkoman</h2>
+                <span class="produkter-count">1 produkt</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/hyra-stadmaskiner/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/steambox.png" alt="Hyra Steam Box" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Hyra städmaskiner</h2>
+                <span class="produkter-count">9 produkter</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://tecnovap.se/produkt-kategori/skraddarsydda-produkter/" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/steam-plant.jpg" alt="Skräddarsydda specialprodukter" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Skräddarsydda specialprodukter</h2>
+                <span class="produkter-count">1 produkt</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="tillbehor.html" class="produkter-card">
+              <div class="produkter-image">
+                <img src="assets/produkter/tillbehor-all.png" alt="Samtliga tillbehör" />
+              </div>
+              <div class="produkter-meta">
+                <h2 class="produkter-title">Samtliga tillbehör</h2>
+                <span class="produkter-count">338 produkter</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta-inner">
+        <p class="contact-cta-eyebrow">Nästa steg</p>
+        <h2 class="contact-cta-heading">Osäker på vilken maskin du behöver?</h2>
+        <p class="contact-cta-body">Vi hjälper dig välja rätt maskin för just dina behov. Boka en kostnadsfri konsultation eller hör av dig för en demo i din egen miljö.</p>
+        <a href="index.html#kontakt" class="btn-red contact-cta-btn">Kontakta oss</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-inner">
+        <section class="footer-col footer-col--contact">
+          <h3 class="footer-heading">Kontaktinformation</h3>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Kontor &amp; Säljavdelning</p>
+            <p>Frösundaviks allé 1</p>
+            <p>169 70 Solna</p>
+          </div>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Lager/service</p>
+            <p>Spjutvägen 1</p>
+            <p>175 61 Järfälla, Sweden</p>
+          </div>
+
+          <p class="footer-contact-line">Tel vxl: <a href="tel:+4685908609">+46 (0)8 590 860 90</a></p>
+          <p class="footer-contact-line">E-post: <a href="mailto:info@tecnovap.se" class="footer-link-white">info@tecnovap.se</a></p>
+          <p class="footer-contact-line"><a href="https://tecnovap.se">tecnovap.se</a></p>
+
+          <p class="footer-policy"><a href="#integritet" class="footer-link-white">Integritetspolicy och kakor</a></p>
+
+          <div class="footer-map">
+            <iframe
+              title="Tecnovap kontor – Google Maps"
+              src="https://maps.google.com/maps?q=Fr%C3%B6sundaviks%20all%C3%A9%201%2C%20Solna&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </section>
+
+        <section class="footer-col footer-col--news">
+          <h3 class="footer-heading">Nyheter &amp; Mässor</h3>
+          <ul class="footer-news">
+            <li>
+              <a href="#news-1">
+                <span class="footer-thumb"><img src="assets/footer-news-1.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Renare stallmiljöer med SpaceVac höghöjdsstädning</strong>
+                  <time datetime="2026-03-31">mars 31, 2026 - 12:59</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-3">
+                <span class="footer-thumb"><img src="assets/footer-news-2.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Möt Tecnovap på Underhållsmässan</strong>
+                  <time datetime="2026-01-19">januari 19, 2026 - 19:41</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-ultra45">
+                <span class="footer-thumb"><img src="assets/footer-news-3.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Ultra 45 Kombiskurmaskin</strong>
+                  <time datetime="2025-11-28">november 28, 2025 - 14:15</time>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="footer-col footer-col--demos">
+          <h3 class="footer-heading">Demofilmer och instruktioner</h3>
+          <ul class="footer-links">
+            <li><a href="#demo-hotell">Hotell, restaurang, kök, livsmedel</a></li>
+            <li><a href="#demo-gym">Gym, simhall och badhus</a></li>
+            <li><a href="#demo-industri">Industri och transportband</a></li>
+            <li><a href="#demo-golv">Golv, mattor och rulltrappor</a></li>
+            <li><a href="#demo-sanitar">Sanitära utrymmen</a></li>
+            <li><a href="#demo-tuggummi">Inga mer tuggummin, fläckar, mögel och ohyra</a></li>
+            <li><a href="#demo-vard">Vård och omsorg</a></li>
+            <li><a href="#demo-stryka">Stryka med ånga</a></li>
+            <li><a href="#demo-service">Service och underhåll av en Tecnovap ångtvätt</a></li>
+            <li><a href="#demo-hoghojd">Höghöjdsstädning inomhus och utomhus med SpaceVac</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <p class="footer-copy">© Copyright - Tecnovap Scandinavia AB</p>
+        <nav class="footer-nav" aria-label="Sekundär">
+          <ul>
+            <li><a href="#om-anga">Om ånga</a></li>
+            <li><a href="#vi-ar-tecnovap">Vi är Tecnovap</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script-edit.js"></script>
+</body>
+</html>

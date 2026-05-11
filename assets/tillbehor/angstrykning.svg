@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 450 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="450" height="450" fill="#F2E8F4"/>
+  <!-- floor line -->
+  <rect x="0" y="360" width="450" height="90" fill="rgba(0,0,0,0.06)"/>
+  <ellipse cx="225" cy="362" rx="170" ry="6" fill="rgba(0,0,0,0.06)"/>
+  <g>
+    <!-- head -->
+    <circle cx="145" cy="130" r="22" fill="#F2C9A6"/>
+    <!-- hair cap -->
+    <path d="M 123 127 A 22 22 0 0 1 167 127 L 167 118 A 22 22 0 0 0 123 118 Z" fill="#1F2933"/>
+    <!-- neck -->
+    <rect x="139" y="148" width="12" height="10" fill="#F2C9A6"/>
+    <!-- torso (shirt) -->
+    <path d="M 119 158 Q 115 220 117 280 L 173 280 Q 175 220 171 158 Z" fill="#3367C6"/>
+    <!-- pants -->
+    <rect x="119" y="280" width="22" height="65" rx="3" fill="#1F2933"/>
+    <rect x="149" y="280" width="22" height="65" rx="3" fill="#1F2933"/>
+    <!-- shoes -->
+    <ellipse cx="131" cy="350" rx="14" ry="5" fill="#0F1419"/>
+    <ellipse cx="159" cy="350" rx="14" ry="5" fill="#0F1419"/>
+  </g>
+  <!-- ironing board -->
+  <rect x="230" y="290" width="200" height="14" rx="5" fill="#9AA5B0"/>
+  <rect x="320" y="304" width="6" height="60" fill="#5A6470"/>
+  <polygon points="290,358 360,358 326,304 320,304" fill="#5A6470"/>
+  <!-- iron -->
+  <path d="M 300 260 L 380 260 Q 395 260 395 275 L 395 290 L 290 290 L 290 275 Q 290 260 300 260 Z" fill="#3A4756"/>
+  <rect x="320" y="244" width="40" height="20" rx="3" fill="#FFF000"/>
+  <!-- steam -->
+  <circle cx="345" cy="306" r="7" fill="white" opacity="0.8"/>
+  <circle cx="370" cy="312" r="5" fill="white" opacity="0.6"/>
+  <circle cx="325" cy="312" r="5" fill="white" opacity="0.6"/>
+  <!-- arm holding iron -->
+  
+  <line x1="171" y1="158" x2="320" y2="254" stroke="#3367C6" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="320" cy="254" r="7" fill="#F2C9A6"/>
+        
+  <ellipse cx="145" cy="355" rx="40" ry="5" fill="rgba(0,0,0,0.12)"/>
+</svg>

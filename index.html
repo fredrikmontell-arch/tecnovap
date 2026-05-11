@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecnovap Scandinavia AB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles-edit.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="phone">Tveka inte att ringa oss vid frågor: <a href="tel:+4685908609">08 590 860 90</a></span>
+        <a href="#service" class="service-link">Till Service &amp; Vanliga frågor</a>
+      </div>
+    </div>
+
+    <div class="main-row-wrap">
+      <div class="main-row">
+        <a href="/" class="logo" aria-label="Tecnovap Scandinavia AB – startsida">
+          <img src="assets/logo.png" alt="Tecnovap Scandinavia AB" />
+        </a>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Öppna meny">
+            <span></span><span></span><span></span>
+          </button>
+
+          <ul id="primary-menu" class="nav-list">
+            <li><a href="#anvandningsomraden">Användningsområden</a></li>
+            <li><a href="#produkter">Produkter</a></li>
+            <li><a href="#tillbehor">Tillbehör</a></li>
+            <li><a href="#kundcase">Kundcase</a></li>
+            <li><a href="#nyhetsbloggen">Nyhetsbloggen</a></li>
+            <li><a href="#hyra">Hyra städmaskiner</a></li>
+            <li><a href="#kontakt">Kontakta oss</a></li>
+          </ul>
+
+          <button class="search-btn" type="button" aria-expanded="false" aria-controls="search-panel" aria-label="Sök">
+            <img src="assets/search.svg" alt="" aria-hidden="true" />
+          </button>
+        </nav>
+      </div>
+
+      <div class="search-panel" id="search-panel" aria-hidden="true">
+        <form class="search-form" role="search" action="#" method="get">
+          <span class="search-form-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            name="q"
+            class="search-input"
+            placeholder="Sök produkter, kundcase, ångtvättar..."
+            autocomplete="off"
+            aria-label="Sök på Tecnovap"
+          />
+          <button type="submit" class="search-submit btn-red">
+            <span>Sök</span>
+          </button>
+          <button type="button" class="search-close" aria-label="Stäng sök">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-full.png">
+        <source src="assets/startsida-tv.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero-content">
+        <div class="hero-overlay">
+          <h1 class="hero-title">Störst i världen på<br />professionella ångtvättar</h1>
+          <p class="hero-subtitle">– Effektivt och miljövänligt!</p>
+        </div>
+
+        <a href="#more" class="hero-cta">
+          <img src="assets/btn-arrow.svg" alt="" aria-hidden="true" />
+          <span>Mer om Tecnovaps ångtvättar</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="features-inner">
+        <h2 class="section-heading">Professionell rengöring i världsklass</h2>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <img src="assets/icon-eye.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3 class="feature-title">Tecnovap störst i<br />världen</h3>
+            <p class="feature-body">
+              Tecnovap finns i över 70 länder och är störst i världen på hygienisk, miljövänlig, och effektiv rengöring med ånga. Hos oss kan du hyra och köpa <a href="#angtvattar" class="red-link">ångtvättar</a> för alla behov. <strong class="red-strong">Välkommen!</strong>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <a href="#hyra" class="feature-icon" aria-label="Hyr städmaskiner av oss">
+              <img src="assets/icon-info.svg" alt="" aria-hidden="true" />
+            </a>
+            <h3 class="feature-title"><a href="#hyra">Hyr städmaskiner av<br />oss!</a></h3>
+            <p class="feature-body">
+              Du vet väl att vi erbjuder uthyrning av ångtvättar och golvskurmaskiner? Liksom av SpaceVac – vårt prisbelönade system för höghöjdsstädning. Du kan även hyra tillbehören som behövs för att utföra jobbet. <a href="#hyra" class="red-link">Läs mer här!</a>
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <img src="assets/icon-leaf.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3 class="feature-title">Utan kemikalier</h3>
+            <p class="feature-body">
+              En ångtvätt hanterar fett-, olje- och sockerfläckar och eliminerar bakterier, mögel och virus helt utan användning av kemikalier. För kök och restauranger är det skönt att veta att man inte riskerar att få kemikalier i mat och livmedel.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="news-inner">
+        <h2 class="section-heading">Vad händer på Tecnovap?</h2>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <a href="#news-1" class="news-image">
+              <img src="assets/news-1.png" alt="Effektiv rengöring med SpaceVac T.E.S.S." />
+            </a>
+            <h3 class="news-title"><a href="#news-1">Effektiv rengöring med SpaceVac T.E.S.S.</a></h3>
+            <p class="news-meta">
+              <a href="#comments-1">0 Kommentarer</a>
+              <span class="news-meta-sep">/</span>
+              <time datetime="2026-04-08">april 8, 2026</time>
+            </p>
+            <p class="news-excerpt">Effektiv rengöring på höjd I många verksamheter samlas fett,…</p>
+            <a href="#news-1" class="news-readmore">
+              <span>Läs mer</span>
+              <img src="assets/icon-arrow-right.svg" alt="" aria-hidden="true" />
+            </a>
+          </article>
+
+          <article class="news-card">
+            <a href="#news-2" class="news-image">
+              <img src="assets/news-2.png" alt="Renare stallmiljöer med SpaceVac höghöjdsstädning" />
+            </a>
+            <h3 class="news-title"><a href="#news-2">Renare stallmiljöer med SpaceVac höghöjdsstädning</a></h3>
+            <p class="news-meta">
+              <a href="#comments-2">0 Kommentarer</a>
+              <span class="news-meta-sep">/</span>
+              <time datetime="2026-03-31">mars 31, 2026</time>
+            </p>
+            <p class="news-excerpt">Renare stallmiljöer börjar på höjden I stall och ridhus…</p>
+            <a href="#news-2" class="news-readmore">
+              <span>Läs mer</span>
+              <img src="assets/icon-arrow-right.svg" alt="" aria-hidden="true" />
+            </a>
+          </article>
+
+          <article class="news-card">
+            <a href="#news-3" class="news-image">
+              <img src="assets/news-3.png" alt="Möt Tecnovap på Underhållsmässan" />
+            </a>
+            <h3 class="news-title"><a href="#news-3">Möt Tecnovap på Underhållsmässan</a></h3>
+            <p class="news-meta">
+              <time datetime="2026-01-19">januari 19, 2026</time>
+            </p>
+            <a href="#news-3" class="news-readmore">
+              <span>Läs mer</span>
+              <img src="assets/icon-arrow-right.svg" alt="" aria-hidden="true" />
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products">
+      <div class="products-inner">
+        <h2 class="section-heading section-heading--uppercase">Våra ångtvättar</h2>
+
+        <div class="products-carousel">
+          <ul class="products-track">
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-power.png" alt="Tecnovap Steam Power" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-power">Steam Power</a></h3>
+                  <p>7,2 kW | 10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-turbo.png" alt="Tecnovap Steam Turbo" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-turbo">Steam Turbo</a></h3>
+                  <p>10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-box-vac.png" alt="Tecnovap Steam Box Vac Industrial" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-box-vac">Steam Box Vac Industrial</a></h3>
+                  <p>10,8 kW | 21,6 kW | 28,8&ndash;36 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-box-top.png" alt="Tecnovap Steam Box Industrial Top Vac" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-box-top">Steam Box Industrial<br />Top Vac</a></h3>
+                  <p>Från 7,2 kW till 36 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-power.png" alt="Tecnovap Steam Power" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-power-2">Steam Power</a></h3>
+                  <p>7,2 kW | 10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-turbo.png" alt="Tecnovap Steam Turbo" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-turbo-2">Steam Turbo</a></h3>
+                  <p>10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-box-vac.png" alt="Tecnovap Steam Box Vac Industrial" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-box-vac-2">Steam Box Vac Industrial</a></h3>
+                  <p>10,8 kW | 21,6 kW | 28,8&ndash;36 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-box-top.png" alt="Tecnovap Steam Box Industrial Top Vac" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-box-top-2">Steam Box Industrial<br />Top Vac</a></h3>
+                  <p>Från 7,2 kW till 36 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-power.png" alt="Tecnovap Steam Power" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-power-3">Steam Power</a></h3>
+                  <p>7,2 kW | 10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="product-card">
+                <div class="product-image">
+                  <img src="assets/product-steam-turbo.png" alt="Tecnovap Steam Turbo" />
+                </div>
+                <div class="product-caption">
+                  <h3><a href="#steam-turbo-3">Steam Turbo</a></h3>
+                  <p>10,8 kW | 14,4 kW | 18,0 kW | 21,6 kW | 28,8 kW | 36,0 kW</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <a href="#alla-produkter" class="btn-red products-cta">Se fler av våra produkter</a>
+      </div>
+    </section>
+
+    <section class="about-steam">
+      <div class="about-steam-inner">
+        <h2 class="section-heading section-heading--uppercase">Om ångtvättar</h2>
+
+        <div class="about-steam-grid">
+          <div class="about-steam-col">
+            <p>Tecnovap ångtvättar är speciellt framtagna för professionella användare och tack vare marknadens största utbud har vi en ångtvätt för snart sagt varje behov. Den heta ångan på närmare 180 grader är mycket effektiv och dessutom miljövänlig, eftersom kemikalier ofta helt kan uteslutas.</p>
+            <p>Ångtvättarna tar städning och rengöring till helt nya nivåer och passar perfekt för badhus, idrottshallar, förskolor, vårdcentraler, industrilokaler, fordon, butiker, hotell och restauranger.</p>
+            <p>För golvrengöring rekommenderar vi våra <a href="#duplex" class="red-link">golvtvättar från Duplex</a> – effektiva och smidiga maskiner för professionellt bruk. Och behöver man sanera efter en brand, eller vid fukt- och mögelskador är ångtvättarna ett säkert val. Det blir absolut rent och allt som luktar illa avlägsnas effektivt.</p>
+          </div>
+
+          <div class="about-steam-col">
+            <p>Dessutom dödar den heta ångan virus, bakterier, loppor och löss.</p>
+            <p>Vi får ofta lovord från våra kunder som nöjt konstaterat att deras lokaler nu är märkbart mycket renare tack vare ångtvättarna från Tecnovap. Och vi levererar även skräddarsydda lösningar om så önskas.</p>
+            <p>Tecnovap verkar i ett 70-tal länder, med kunder som Nestlé, Pizza Hut, Hilton Hotels, Hyatt Corporation, Fazer, Kraftfood, Scandic Hotels, SJ, Sodexo, Tallink, Samhall och Viking Line. För att nämna några.</p>
+            <p class="about-steam-signature">Tommie Nisula, VD Tecnovap Scandinavia AB</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="testimonials-inner">
+        <h2 class="section-heading">Läs vad våra kunder tycker om oss</h2>
+
+        <div class="testimonials-grid">
+          <figure class="testimonial">
+            <div class="testimonial-avatar">
+              <img src="assets/avatar-peter.jpg" alt="" />
+            </div>
+            <div class="testimonial-body">
+              <blockquote>– Jag kan verkligen rekommendera att använda ångtvättarna från Tecnovap. Vi sparar vatten och pengar. Vi använder nästan inga kemikalier, vilket är bra både för miljön och personalens hälsa.</blockquote>
+              <figcaption>
+                <strong>Peter</strong>
+                <span>Housekeeping Manager</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="testimonial">
+            <div class="testimonial-avatar testimonial-avatar--scandic">
+              <img src="assets/avatar-michael.png" alt="" />
+            </div>
+            <div class="testimonial-body">
+              <blockquote>– Jag knappt mina ögon så rent det blev och dessutom desinficerat på köpet. Aldrig mer starka kemikalier och högtryck för vår del.</blockquote>
+              <figcaption>
+                <strong>Michael</strong>
+                <span>Ansvarig Centralbadet Norrköping</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="testimonial">
+            <div class="testimonial-avatar">
+              <img src="assets/avatar-ronny.jpg" alt="" />
+            </div>
+            <div class="testimonial-body">
+              <blockquote>– Det enda jag ångrar är att vi inte investerade i en ångtvätt från Tecnovap långt tidigare.</blockquote>
+              <figcaption>
+                <strong>Ronny</strong>
+                <span>Produktionschef</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="testimonial">
+            <div class="testimonial-avatar">
+              <img src="assets/avatar-anita.jpg" alt="" />
+            </div>
+            <div class="testimonial-body">
+              <blockquote>– Ångmaskinerna har verkligen passat oss bra och jag rekommenderar de varmt. Vi kommer aldrig att gå tillbaka och städa med starka kemikalier igen.</blockquote>
+              <figcaption>
+                <strong>Anita</strong>
+                <span>Platsansvarig i Norrtälje badhus</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="brands-inner">
+        <h3 class="brands-heading">Här används våra produkter</h3>
+      </div>
+
+      <ul class="brands-track">
+        <li class="brand"><img src="assets/brand-carlsberg.png" alt="Carlsberg" /></li>
+        <li class="brand"><img src="assets/brand-max.png" alt="MAX" /></li>
+        <li class="brand"><img src="assets/brand-scandic.png" alt="Scandic" /></li>
+        <li class="brand"><img src="assets/brand-pagen.png" alt="Pågen" /></li>
+        <li class="brand"><img src="assets/brand-carlsberg.png" alt="Carlsberg" /></li>
+        <li class="brand"><img src="assets/brand-max.png" alt="MAX" /></li>
+        <li class="brand"><img src="assets/brand-scandic.png" alt="Scandic" /></li>
+        <li class="brand"><img src="assets/brand-pagen.png" alt="Pågen" /></li>
+        <li class="brand"><img src="assets/brand-carlsberg.png" alt="Carlsberg" /></li>
+        <li class="brand"><img src="assets/brand-max.png" alt="MAX" /></li>
+        <li class="brand"><img src="assets/brand-scandic.png" alt="Scandic" /></li>
+        <li class="brand"><img src="assets/brand-pagen.png" alt="Pågen" /></li>
+      </ul>
+    </section>
+
+    <section class="cases">
+      <div class="cases-inner">
+        <h2 class="section-heading section-heading--uppercase">Kundcase</h2>
+        <p class="cases-intro">Här kan du läsa om några intressanta kundcase där ånga löst en mängd olika problem, dessutom både effektivt och miljövänligt.</p>
+
+        <div class="cases-grid">
+          <a href="#case-nilssons" class="case-card">
+            <div class="case-image">
+              <img src="assets/case-nilssons.jpg" alt="Nilssons Konditori & Bageri" />
+            </div>
+            <div class="case-caption">
+              <h3>Nilssons Konditori &amp; Bageri</h3>
+            </div>
+          </a>
+
+          <a href="#case-nolhaga" class="case-card">
+            <div class="case-image">
+              <img src="assets/case-nolhaga.jpg" alt="Nolhaga Parkbad" />
+            </div>
+            <div class="case-caption">
+              <h3>Nolhaga Parkbad</h3>
+            </div>
+          </a>
+
+          <a href="#case-klt" class="case-card">
+            <div class="case-image">
+              <img src="assets/case-klt.jpg" alt="KLT Kristianstad" />
+            </div>
+            <div class="case-caption">
+              <h3>KLT Kristianstad</h3>
+            </div>
+          </a>
+        </div>
+
+        <a href="#alla-kundcase" class="btn-red cases-cta">Se fler kundcase här</a>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta-inner">
+        <p class="contact-cta-eyebrow">Nästa steg</p>
+        <h2 class="contact-cta-heading">Kontakta oss för en kostnadsfri konsultation</h2>
+        <p class="contact-cta-body">Hos oss på Tecnovap kan du alltid få en gratis konsultation av våra produkter. Vi visar hur de fungerar och du får även möjligheten att själv prova i just din miljö.</p>
+        <a href="#kontakt" class="btn-red contact-cta-btn">Kontakta oss</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-inner">
+        <section class="footer-col footer-col--contact">
+          <h3 class="footer-heading">Kontaktinformation</h3>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Kontor &amp; Säljavdelning</p>
+            <p>Frösundaviks allé 1</p>
+            <p>169 70 Solna</p>
+          </div>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Lager/service</p>
+            <p>Spjutvägen 1</p>
+            <p>175 61 Järfälla, Sweden</p>
+          </div>
+
+          <p class="footer-contact-line">Tel vxl: <a href="tel:+4685908609">+46 (0)8 590 860 90</a></p>
+          <p class="footer-contact-line">E-post: <a href="mailto:info@tecnovap.se" class="footer-link-white">info@tecnovap.se</a></p>
+          <p class="footer-contact-line"><a href="https://tecnovap.se">tecnovap.se</a></p>
+
+          <p class="footer-policy"><a href="#integritet" class="footer-link-white">Integritetspolicy och kakor</a></p>
+
+          <div class="footer-map">
+            <iframe
+              title="Tecnovap kontor – Google Maps"
+              src="https://maps.google.com/maps?q=Fr%C3%B6sundaviks%20all%C3%A9%201%2C%20Solna&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </section>
+
+        <section class="footer-col footer-col--news">
+          <h3 class="footer-heading">Nyheter &amp; Mässor</h3>
+          <ul class="footer-news">
+            <li>
+              <a href="#news-1">
+                <span class="footer-thumb"><img src="assets/footer-news-1.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Renare stallmiljöer med SpaceVac höghöjdsstädning</strong>
+                  <time datetime="2026-03-31">mars 31, 2026 - 12:59</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-3">
+                <span class="footer-thumb"><img src="assets/footer-news-2.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Möt Tecnovap på Underhållsmässan</strong>
+                  <time datetime="2026-01-19">januari 19, 2026 - 19:41</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-ultra45">
+                <span class="footer-thumb"><img src="assets/footer-news-3.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Ultra 45 Kombiskurmaskin</strong>
+                  <time datetime="2025-11-28">november 28, 2025 - 14:15</time>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="footer-col footer-col--demos">
+          <h3 class="footer-heading">Demofilmer och instruktioner</h3>
+          <ul class="footer-links">
+            <li><a href="#demo-hotell">Hotell, restaurang, kök, livsmedel</a></li>
+            <li><a href="#demo-gym">Gym, simhall och badhus</a></li>
+            <li><a href="#demo-industri">Industri och transportband</a></li>
+            <li><a href="#demo-golv">Golv, mattor och rulltrappor</a></li>
+            <li><a href="#demo-sanitar">Sanitära utrymmen</a></li>
+            <li><a href="#demo-tuggummi">Inga mer tuggummin, fläckar, mögel och ohyra</a></li>
+            <li><a href="#demo-vard">Vård och omsorg</a></li>
+            <li><a href="#demo-stryka">Stryka med ånga</a></li>
+            <li><a href="#demo-service">Service och underhåll av en Tecnovap ångtvätt</a></li>
+            <li><a href="#demo-hoghojd">Höghöjdsstädning inomhus och utomhus med SpaceVac</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <p class="footer-copy">© Copyright - Tecnovap Scandinavia AB</p>
+        <nav class="footer-nav" aria-label="Sekundär">
+          <ul>
+            <li><a href="#om-anga">Om ånga</a></li>
+            <li><a href="#vi-ar-tecnovap">Vi är Tecnovap</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script-edit.js"></script>
+</body>
+</html>
