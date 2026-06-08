@@ -81,10 +81,53 @@
         </nav>
 
         <div class="product-hero-grid">
-          <div class="product-hero-gallery">
+          <div class="product-hero-gallery" data-gallery>
             <div class="product-hero-image">
-              <img src="assets/produkt/steam-turbo/hero.jpg" alt="Tecnovap Steam Turbo ångtvätt" />
+              <img id="product-main-image" src="assets/produkt/steam-turbo/hero.jpg" alt="Tecnovap Steam Turbo ångtvätt" />
             </div>
+
+            <ul class="product-thumbs" role="tablist" aria-label="Produktbilder">
+              <li>
+                <button type="button"
+                        class="product-thumb is-active"
+                        data-image="assets/produkt/steam-turbo/hero.jpg"
+                        data-alt="Tecnovap Steam Turbo ångtvätt"
+                        aria-label="Steam Turbo — översikt"
+                        aria-selected="true">
+                  <img src="assets/produkt/steam-turbo/hero.jpg" alt="" />
+                </button>
+              </li>
+              <li>
+                <button type="button"
+                        class="product-thumb"
+                        data-image="assets/produkter/steambox.png"
+                        data-alt="Steam Turbo — alternativ konfiguration"
+                        aria-label="Alternativ konfiguration"
+                        aria-selected="false">
+                  <img src="assets/produkter/steambox.png" alt="" />
+                </button>
+              </li>
+              <li>
+                <button type="button"
+                        class="product-thumb"
+                        data-image="assets/produkt/steam-turbo/geyser1.jpg"
+                        data-alt="Steam Turbo med Geyser 1 slangsats"
+                        aria-label="Med Geyser 1 slang"
+                        aria-selected="false">
+                  <img src="assets/produkt/steam-turbo/geyser1.jpg" alt="" />
+                </button>
+              </li>
+              <li>
+                <button type="button"
+                        class="product-thumb"
+                        data-image="assets/produkt/steam-turbo/tess.png"
+                        data-alt="Steam Turbo med T.E.S.S. kontrollpanel"
+                        aria-label="Med T.E.S.S. kontrollpanel"
+                        aria-selected="false">
+                  <img src="assets/produkt/steam-turbo/tess.png" alt="" />
+                </button>
+              </li>
+            </ul>
           </div>
 
           <div class="product-hero-info">

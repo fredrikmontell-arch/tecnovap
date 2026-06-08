@@ -24,7 +24,10 @@
       "Bash(git -c commit.gpgsign=false commit -m ' *)",
       "Bash(git remote *)",
       "Bash(git push *)",
-      "Bash(brew install *)"
+      "Bash(brew install *)",
+      "Bash(git pull *)",
+      "WebFetch(domain:tecnovap.se)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }

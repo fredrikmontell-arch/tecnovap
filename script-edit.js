@@ -84,6 +84,56 @@
   });
 })();
 
+// Product gallery — click thumbnails to swap the main image
+(function () {
+  const gallery = document.querySelector("[data-gallery]");
+  if (!gallery) return;
+
+  const mainImage = gallery.querySelector(".product-hero-image img");
+  const thumbs = gallery.querySelectorAll(".product-thumb");
+  if (!mainImage || !thumbs.length) return;
+
+  // Preload all gallery images for snappy swaps
+  thumbs.forEach((thumb) => {
+    const url = thumb.dataset.image;
+    if (!url) return;
+    const pre = new Image();
+    pre.src = url;
+  });
+
+  thumbs.forEach((thumb) => {
+    thumb.addEventListener("click", () => {
+      if (thumb.classList.contains("is-active")) return;
+
+      const newSrc = thumb.dataset.image;
+      const newAlt = thumb.dataset.alt || "";
+
+      mainImage.classList.add("is-swapping");
+
+      const swap = () => {
+        mainImage.src = newSrc;
+        mainImage.alt = newAlt;
+        requestAnimationFrame(() => mainImage.classList.remove("is-swapping"));
+      };
+
+      const preloader = new Image();
+      preloader.src = newSrc;
+      if (preloader.complete) {
+        setTimeout(swap, 120);
+      } else {
+        preloader.onload = swap;
+      }
+
+      thumbs.forEach((t) => {
+        t.classList.remove("is-active");
+        t.setAttribute("aria-selected", "false");
+      });
+      thumb.classList.add("is-active");
+      thumb.setAttribute("aria-selected", "true");
+    });
+  });
+})();
+
 // Grab-and-drag horizontal carousels (desktop mouse; touch uses native scroll)
 function initDragCarousel(track) {
   if (!track) return;
@@ -134,3 +184,98 @@ function initDragCarousel(track) {
 }
 
 initDragCarousel(document.querySelector(".products-track"));
+
+// Initial peek: scroll the products carousel so the first card visibly
+// extends past the left viewport edge, mirroring the right-side bleed.
+function setProductsCarouselPeek() {
+  const track = document.querySelector(".products-track");
+  if (!track) return;
+  const padLeft = parseFloat(getComputedStyle(track).paddingLeft) || 0;
+  track.scrollLeft = padLeft + 80;
+}
+requestAnimationFrame(setProductsCarouselPeek);
+
+// Case-detail slideshow: cross-fade slides with prev/next buttons,
+// dot indicators, keyboard navigation, and auto-advance (paused on hover).
+(function initCaseSlideshow() {
+  const root = document.querySelector("[data-slideshow]");
+  if (!root) return;
+  const slides = Array.from(root.querySelectorAll(".case-detail-slide"));
+  const dots = Array.from(root.querySelectorAll(".case-detail-slideshow-dot"));
+  const prev = root.querySelector(".case-detail-slideshow-btn--prev");
+  const next = root.querySelector(".case-detail-slideshow-btn--next");
+  if (slides.length <= 1) return;
+
+  let index = 0;
+  let timer = null;
+  const AUTOPLAY_MS = 6000;
+
+  const show = (i) => {
+    index = (i + slides.length) % slides.length;
+    slides.forEach((slide, n) => slide.classList.toggle("is-active", n === index));
+    dots.forEach((dot, n) => {
+      const active = n === index;
+      dot.classList.toggle("is-active", active);
+      dot.setAttribute("aria-selected", active ? "true" : "false");
+    });
+  };
+
+  const goNext = () => show(index + 1);
+  const goPrev = () => show(index - 1);
+
+  const start = () => {
+    stop();
+    timer = setInterval(goNext, AUTOPLAY_MS);
+  };
+  const stop = () => {
+    if (timer) clearInterval(timer);
+    timer = null;
+  };
+
+  next.addEventListener("click", () => { goNext(); start(); });
+  prev.addEventListener("click", () => { goPrev(); start(); });
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      show(parseInt(dot.dataset.index, 10));
+      start();
+    });
+  });
+
+  root.addEventListener("mouseenter", stop);
+  root.addEventListener("mouseleave", start);
+  root.addEventListener("focusin", stop);
+  root.addEventListener("focusout", start);
+
+  root.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { goNext(); start(); }
+    if (e.key === "ArrowLeft") { goPrev(); start(); }
+  });
+
+  start();
+})();
+
+// Kundcase filter: filter cards by category pill
+(function initKundcaseFilter() {
+  const filters = document.querySelectorAll(".kundcase-filter");
+  const items = document.querySelectorAll(".kundcase-item");
+  const empty = document.querySelector(".kundcase-empty");
+  if (!filters.length || !items.length) return;
+
+  filters.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.filter;
+      filters.forEach((f) => {
+        const active = f === btn;
+        f.classList.toggle("is-active", active);
+        f.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      let visible = 0;
+      items.forEach((item) => {
+        const match = target === "alla" || item.dataset.category === target;
+        item.classList.toggle("is-hidden", !match);
+        if (match) visible++;
+      });
+      if (empty) empty.hidden = visible > 0;
+    });
+  });
+})();

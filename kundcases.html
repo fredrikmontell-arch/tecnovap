@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Kundcase – Tecnovap Scandinavia AB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles-edit.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="phone">Tveka inte att ringa oss vid frågor: <a href="tel:+4685908609">08 590 860 90</a></span>
+        <a href="#service" class="service-link">Till Service &amp; Vanliga frågor</a>
+      </div>
+    </div>
+
+    <div class="main-row-wrap">
+      <div class="main-row">
+        <a href="index.html" class="logo" aria-label="Tecnovap Scandinavia AB – startsida">
+          <img src="assets/logo.png" alt="Tecnovap Scandinavia AB" />
+        </a>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Öppna meny">
+            <span></span><span></span><span></span>
+          </button>
+
+          <ul id="primary-menu" class="nav-list">
+            <li><a href="index.html#anvandningsomraden">Användningsområden</a></li>
+            <li><a href="produkter.html">Produkter</a></li>
+            <li><a href="tillbehor.html">Tillbehör</a></li>
+            <li><a href="kundcases.html" aria-current="page">Kundcase</a></li>
+            <li><a href="index.html#nyhetsbloggen">Nyhetsbloggen</a></li>
+            <li><a href="hyra-stadmaskiner.html">Hyra städmaskiner</a></li>
+            <li><a href="kontakta-oss.html">Kontakta oss</a></li>
+          </ul>
+
+          <button class="search-btn" type="button" aria-expanded="false" aria-controls="search-panel" aria-label="Sök">
+            <img src="assets/search.svg" alt="" aria-hidden="true" />
+          </button>
+        </nav>
+      </div>
+
+      <div class="search-panel" id="search-panel" aria-hidden="true">
+        <form class="search-form" role="search" action="#" method="get">
+          <span class="search-form-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            name="q"
+            class="search-input"
+            placeholder="Sök produkter, kundcase, ångtvättar..."
+            autocomplete="off"
+            aria-label="Sök på Tecnovap"
+          />
+          <button type="submit" class="search-submit btn-red"><span>Sök</span></button>
+          <button type="button" class="search-close" aria-label="Stäng sök">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--breadcrumb-only">
+      <div class="page-hero-inner">
+        <nav class="breadcrumbs" aria-label="Brödsmulor">
+          <a href="index.html">Hem</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Kundcase</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="kundcase-intro">
+      <div class="kundcase-intro-inner">
+        <p class="kundcase-intro-eyebrow">Kundcase</p>
+        <h1 class="kundcase-intro-heading">Verkliga resultat — från hotellkök till flygplats</h1>
+        <p class="kundcase-intro-body">Möt företagen som ersatt kemikalier med ren ånga och fått renare lokaler, sänkta kostnader och en bättre arbetsmiljö. Filtrera nedan på den bransch som är mest relevant för dig.</p>
+      </div>
+    </section>
+
+    <section class="kundcase-list">
+      <div class="kundcase-list-inner">
+        <div class="kundcase-filters" role="tablist" aria-label="Filtrera kundcase efter bransch">
+          <button type="button" class="kundcase-filter is-active" data-filter="alla" role="tab" aria-selected="true">Alla <span class="kundcase-filter-count">12</span></button>
+          <button type="button" class="kundcase-filter" data-filter="flygplats" role="tab" aria-selected="false">Flygplats <span class="kundcase-filter-count">1</span></button>
+          <button type="button" class="kundcase-filter" data-filter="industri" role="tab" aria-selected="false">Industri <span class="kundcase-filter-count">1</span></button>
+          <button type="button" class="kundcase-filter" data-filter="livsmedel" role="tab" aria-selected="false">Livsmedel <span class="kundcase-filter-count">5</span></button>
+          <button type="button" class="kundcase-filter" data-filter="simhall" role="tab" aria-selected="false">Simhall &amp; badhus <span class="kundcase-filter-count">2</span></button>
+          <button type="button" class="kundcase-filter" data-filter="tradgard" role="tab" aria-selected="false">Trädgård <span class="kundcase-filter-count">1</span></button>
+          <button type="button" class="kundcase-filter" data-filter="transport" role="tab" aria-selected="false">Transport <span class="kundcase-filter-count">2</span></button>
+        </div>
+
+        <ul class="kundcase-grid">
+          <li class="kundcase-item" data-category="livsmedel">
+            <a href="#case-nilssons" class="kundcase-card">
+              <div class="kundcase-image">
+                <img src="assets/case-nilssons.jpg" alt="Nilssons Konditori &amp; Bageri" loading="lazy" />
+                <span class="kundcase-badge">Livsmedel</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Nilssons Konditori &amp; Bageri</h2>
+                <p class="kundcase-excerpt">Hur ett anrikt bageri tog bort kemikalierna och fick blanka ugnar — utan att tappa fart i produktionen.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="simhall">
+            <a href="#case-nolhaga" class="kundcase-card">
+              <div class="kundcase-image">
+                <img src="assets/case-nolhaga.jpg" alt="Nolhaga Parkbad" loading="lazy" />
+                <span class="kundcase-badge">Simhall &amp; badhus</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Nolhaga Parkbad</h2>
+                <p class="kundcase-excerpt">Duplex-ångrengöring som kapade städtiden i halv och gjorde omklädningsrummen mätbart renare.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="livsmedel">
+            <a href="#case-klt" class="kundcase-card">
+              <div class="kundcase-image">
+                <img src="assets/case-klt.jpg" alt="KLT Kristianstad" loading="lazy" />
+                <span class="kundcase-badge">Livsmedel</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">KLT Kristianstad</h2>
+                <p class="kundcase-excerpt">Frystunnelrengöring i livsmedelsproduktion — ånga som dödar bakterier utan att stoppa linjen.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="flygplats">
+            <a href="#case-samhall" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--blue">
+                <span class="kundcase-image-emoji" aria-hidden="true">✈︎</span>
+                <span class="kundcase-badge">Flygplats</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Samhall Arlanda</h2>
+                <p class="kundcase-excerpt">Höghöjdsstädning med SpaceVac på en av Nordens största flygplatser — säkert, snabbt och utan ställningar.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="livsmedel">
+            <a href="#case-delicato" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--pink">
+                <span class="kundcase-image-emoji" aria-hidden="true">🧁</span>
+                <span class="kundcase-badge">Livsmedel</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Delicato</h2>
+                <p class="kundcase-excerpt">Transportband i konditoriproduktionen — så bytte Delicato kemikalier mot ren ånga.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="transport">
+            <a href="#case-future-car" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--green">
+                <span class="kundcase-image-emoji" aria-hidden="true">🚗</span>
+                <span class="kundcase-badge">Transport</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Future Car Care</h2>
+                <p class="kundcase-excerpt">Svanenmärkt biltvätt som rengör med ånga istället för kemikalier — bättre för bilen och miljön.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="livsmedel">
+            <a href="#case-ica" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--yellow">
+                <span class="kundcase-image-emoji" aria-hidden="true">🛒</span>
+                <span class="kundcase-badge">Livsmedel</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">ICA Supermarket</h2>
+                <p class="kundcase-excerpt">Daglig ångrengöring av kyldiskar, frukt &amp; grönt och varuintag — så blev butiken märkbart renare.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="tradgard">
+            <a href="#case-ulriksdal" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--green">
+                <span class="kundcase-image-emoji" aria-hidden="true">🌿</span>
+                <span class="kundcase-badge">Trädgård</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Ulriksdals Slottsträdgård</h2>
+                <p class="kundcase-excerpt">Ogräsbekämpning med ånga — så håller slottsträdgården gångar och grus rena utan glyfosat.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="livsmedel">
+            <a href="#case-heart-of-sweden" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--pink">
+                <span class="kundcase-image-emoji" aria-hidden="true">🍓</span>
+                <span class="kundcase-badge">Livsmedel</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Heart of Sweden</h2>
+                <p class="kundcase-excerpt">Jordgubbsförädlare som tog hygienen till nästa nivå med ånga i hela produktionsflödet.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="simhall">
+            <a href="#case-norrtalje" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--blue">
+                <span class="kundcase-image-emoji" aria-hidden="true">🏊‍♀︎</span>
+                <span class="kundcase-badge">Simhall &amp; badhus</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Norrtälje Badhus</h2>
+                <p class="kundcase-excerpt">Aldrig mer starka kemikalier — Anita på badhuset berättar om resan från högtryck till ren ånga.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="transport">
+            <a href="#case-angmannen" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--yellow">
+                <span class="kundcase-image-emoji" aria-hidden="true">🐴</span>
+                <span class="kundcase-badge">Transport</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Ångmannen</h2>
+                <p class="kundcase-excerpt">Mobil hästtransport-rengöring med ånga — desinficering utan kemikalier för djurens välmående.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+
+          <li class="kundcase-item" data-category="industri">
+            <a href="#case-easywash" class="kundcase-card">
+              <div class="kundcase-image kundcase-image--placeholder kundcase-image--blue">
+                <span class="kundcase-image-emoji" aria-hidden="true">🔥</span>
+                <span class="kundcase-badge">Industri</span>
+              </div>
+              <div class="kundcase-meta">
+                <h2 class="kundcase-title">Easy Wash Fire Security</h2>
+                <p class="kundcase-excerpt">Hur brandskyddsutrustning hålls i toppskick — ångrengöring som klarar både sot och olja.</p>
+                <span class="kundcase-readmore">Läs case<svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1l5 5-5 5M1 6h16"/></svg></span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <p class="kundcase-empty" role="status" hidden>Inga kundcase i den här kategorin just nu.</p>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta-inner">
+        <p class="contact-cta-eyebrow">Bli nästa kundcase</p>
+        <h2 class="contact-cta-heading">När hygien och renlighet betyder något</h2>
+        <p class="contact-cta-body">Vill du ha samma resultat hos er? Hör av dig så går vi tillsammans igenom era ytor, era behov och rätt lösning — med skonsamma och miljövänliga metoder.</p>
+        <a href="kontakta-oss.html" class="btn-red contact-cta-btn">Kontakta oss</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-inner">
+        <section class="footer-col footer-col--contact">
+          <h3 class="footer-heading">Kontaktinformation</h3>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Kontor &amp; Säljavdelning</p>
+            <p>Frösundaviks allé 1</p>
+            <p>169 70 Solna</p>
+          </div>
+
+          <div class="footer-address">
+            <p class="footer-address-label">Lager/service</p>
+            <p>Spjutvägen 1</p>
+            <p>175 61 Järfälla, Sweden</p>
+          </div>
+
+          <p class="footer-contact-line">Tel vxl: <a href="tel:+4685908609">+46 (0)8 590 860 90</a></p>
+          <p class="footer-contact-line">E-post: <a href="mailto:info@tecnovap.se" class="footer-link-white">info@tecnovap.se</a></p>
+          <p class="footer-contact-line"><a href="https://tecnovap.se">tecnovap.se</a></p>
+
+          <p class="footer-policy"><a href="#integritet" class="footer-link-white">Integritetspolicy och kakor</a></p>
+
+          <div class="footer-map">
+            <iframe
+              title="Tecnovap kontor – Google Maps"
+              src="https://maps.google.com/maps?q=Fr%C3%B6sundaviks%20all%C3%A9%201%2C%20Solna&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </section>
+
+        <section class="footer-col footer-col--news">
+          <h3 class="footer-heading">Nyheter &amp; Mässor</h3>
+          <ul class="footer-news">
+            <li>
+              <a href="#news-1">
+                <span class="footer-thumb"><img src="assets/footer-news-1.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Renare stallmiljöer med SpaceVac höghöjdsstädning</strong>
+                  <time datetime="2026-03-31">mars 31, 2026 - 12:59</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-3">
+                <span class="footer-thumb"><img src="assets/footer-news-2.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Möt Tecnovap på Underhållsmässan</strong>
+                  <time datetime="2026-01-19">januari 19, 2026 - 19:41</time>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="#news-ultra45">
+                <span class="footer-thumb"><img src="assets/footer-news-3.png" alt="" /></span>
+                <span class="footer-news-body">
+                  <strong>Ultra 45 Kombiskurmaskin</strong>
+                  <time datetime="2025-11-28">november 28, 2025 - 14:15</time>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="footer-col footer-col--demos">
+          <h3 class="footer-heading">Demofilmer och instruktioner</h3>
+          <ul class="footer-links">
+            <li><a href="#demo-hotell">Hotell, restaurang, kök, livsmedel</a></li>
+            <li><a href="#demo-gym">Gym, simhall och badhus</a></li>
+            <li><a href="#demo-industri">Industri och transportband</a></li>
+            <li><a href="#demo-golv">Golv, mattor och rulltrappor</a></li>
+            <li><a href="#demo-sanitar">Sanitära utrymmen</a></li>
+            <li><a href="#demo-tuggummi">Inga mer tuggummin, fläckar, mögel och ohyra</a></li>
+            <li><a href="#demo-vard">Vård och omsorg</a></li>
+            <li><a href="#demo-stryka">Stryka med ånga</a></li>
+            <li><a href="#demo-service">Service och underhåll av en Tecnovap ångtvätt</a></li>
+            <li><a href="#demo-hoghojd">Höghöjdsstädning inomhus och utomhus med SpaceVac</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <p class="footer-copy">© Copyright - Tecnovap Scandinavia AB</p>
+        <nav class="footer-nav" aria-label="Sekundär">
+          <ul>
+            <li><a href="#om-anga">Om ånga</a></li>
+            <li><a href="#vi-ar-tecnovap">Vi är Tecnovap</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script-edit.js?v=3"></script>
+</body>
+</html>
